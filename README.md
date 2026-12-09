@@ -5,7 +5,7 @@ Features
 - Show details such as humidity and wind speed (if implemented)
 - Responsive layout for desktop and mobie
 Built W
-- HTM
+- HT
 - CS
 - JavaScrip
 - Weather API (add the API name you used)
