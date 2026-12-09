@@ -10,7 +10,7 @@ Built W
 - JavaScrip
 - Weather API (add the API name you used)
 Getting Starte
-1. Clone or download this project.
+1. Clone or download this project
 2. Open index.html in your browser.
 If the app uses an API key, add it where the project expects it before searching for weather.
 Project Structure
