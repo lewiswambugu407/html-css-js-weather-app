@@ -4,7 +4,7 @@ Features
 - Display temperature and weather conditions
 - Show details such as humidity and wind speed (if implemented)
 - Responsive layout for desktop and mobie
-Built Wi
+Built W
 - HTM
 - CS
 - JavaScript
