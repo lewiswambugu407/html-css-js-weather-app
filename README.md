@@ -6,7 +6,7 @@ Features
 - Responsive layout for desktop and mobie
 Built Wit
 - HTML
-- CSS
+- CS
 - JavaScript
 - Weather API (add the API name you used)
 Getting Started
