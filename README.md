@@ -1,7 +1,7 @@
 A responsive weather app built with HTML, CSS, and JavaScript. Search for a city to view its current weather.
 Features
 - Search weather by city
-- Display temperature and weather conditions
+- Display temperature and weather condition
 - Show details such as humidity and wind speed (if implemented)
 - Responsive layout for desktop and mobie
 Built 
