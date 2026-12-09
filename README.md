@@ -7,7 +7,7 @@ Features
 Built W
 - HTM
 - CS
-- JavaScript
+- JavaScrip
 - Weather API (add the API name you used)
 Getting Starte
 1. Clone or download this project.
