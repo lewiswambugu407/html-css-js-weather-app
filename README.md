@@ -3,7 +3,7 @@ Features
 - Search weather by city
 - Display temperature and weather conditions
 - Show details such as humidity and wind speed (if implemented)
-- Responsive layout for desktop and mobile
+- Responsive layout for desktop and mobie
 Built With
 - HTML
 - CSS
