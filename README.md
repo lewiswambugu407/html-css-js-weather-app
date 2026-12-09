@@ -6,7 +6,7 @@ Features
 - Responsive layout for desktop and mobi
 Built
 - H
-- 
+
 - C
 - JavaScrip
 - Weather API (add the API name you used
