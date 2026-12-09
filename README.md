@@ -8,7 +8,7 @@ Built W
 - HT
 - CS
 - JavaScrip
-- Weather API (add the API name you used)
+- Weather API (add the API name you used
 Getting Starte
 1. Clone or download this project
 2. Open index.html in your browser.
