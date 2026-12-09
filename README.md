@@ -7,7 +7,7 @@ Features
 Built
 - H
 - 
-- CS
+- C
 - JavaScrip
 - Weather API (add the API name you used
 Getting Starte
